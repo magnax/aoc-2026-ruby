@@ -11,6 +11,6 @@ input_file = test ? 'test-data.txt' : 'data.txt'
 
 solution_file_name = File.join(Dir.pwd, "day-#{day}/solution-#{part}.rb")
 
-@input_file_name = File.join(Dir.pwd, 'day-01', input_file)
+@input_file_name = File.join(Dir.pwd, "day-#{day}", input_file)
 
 require_relative(solution_file_name)
